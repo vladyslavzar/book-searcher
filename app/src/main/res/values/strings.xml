@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Book Searcher</string>
+    <string name="search_hint">Enter book title or author</string>
+    <string name="search_button">Search</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="clear_recent_searches">Clear recent searches</string>
+    <string name="favorites">Favorites</string>
+    <string name="favorites_empty">No favorites yet. Open any book and tap Add to favorites to save it here.</string>
+    <string name="clear_favorites">Clear favorites</string>
+    <string name="add_to_favorites">Add to favorites</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
+    <string name="favorite_unavailable">Favorite unavailable</string>
+    <string name="saved_to_favorites">Saved to favorites.</string>
+    <string name="removed_from_favorites">Removed from favorites.</string>
+    <string name="no_results">No results found.</string>
+    <string name="error_network">Network error. Please try again.</string>
+    <string name="error_empty_query">Please enter a search query.</string>
+    <string name="book_details">Book Details</string>
+    <string name="unknown_title">Unknown title</string>
+    <string name="unknown_author">Unknown author</string>
+    <string name="no_description_available">No description available.</string>
+    <string name="no_book_data">Book details unavailable.</string>
+    <string name="book_cover_description">Book cover image</string>
+    <string name="book_cover_placeholder_description">Book cover placeholder</string>
+</resources>

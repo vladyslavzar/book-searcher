@@ -1,0 +1,6 @@
+# Android SDK path on Windows
+sdk.dir=C:\\Users\\laptop\\AppData\\Local\\Android\\Sdk
+
+# Optional Google Books API key used by this project
+GOOGLE_BOOKS_API_KEY=your_api_key_here
+
